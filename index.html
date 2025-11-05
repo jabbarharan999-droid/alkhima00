@@ -1,0 +1,116 @@
+<link rel="stylesheet" href="style.css">
+
+
+
+<!-- menu toggle -->
+<div class="header-wrap">
+  <div class="menu-toggle">
+    <!-- hidden checkbox to control social sheet -->
+    <input id="menu-checkbox" type="checkbox" />
+    <label for="menu-checkbox" class="menu-btn" aria-label="فتح قائمة التواصل">
+     <div class="menu-icon" onclick="toggleMenu()">
+  <div class="bar"></div>
+  <div class="bar"></div>
+  <div class="bar"></div>
+</div>
+    </label>
+
+    <!-- social sheet appears when checkbox checked -->
+    <nav class="social-sheet" aria-hidden="true">
+      <a class="social-link" href="https://www.instagram.com/Vo._y" target="_blank" rel="noopener">
+        <img alt="instagram" src="https://cdn-icons-png.flaticon.com/512/174/174855.png"> انستا
+      </a>
+      <a class="social-link" href="https://www.facebook.com/share/1Gjm5qwbP4/?mibextid=wwXIfr" target="_blank" rel="noopener">
+        <img alt="facebook" src="https://cdn-icons-png.flaticon.com/512/733/733547.png"> فيسبوك
+      </a>
+    </nav>
+  </div>
+
+  <!-- logo centered -->
+  <div class="logo-wrap" role="banner">
+    <!-- Save your logo file as 'logo.png' in the same folder -->
+    <img class="logo" src="image/kh.png.jpg" alt="لوغو مطعم وكافيه الخيمة" />
+    <div class="site-title">مطعم وكافيه الخيمة</div>
+    <div class="site-sub small">منيو إلكتروني احترافي — ستايل فاخر</div>
+  </div>
+</div>
+
+<!-- categories list -->
+<main class="container" role="main">
+  <a class="card" href="fastfood.html">
+    <img class="thumb" src="https://media.gemini.media/img/large/2020/9/13/2020_9_13_0_29_29_594.jpg" alt="fast food">
+    <div class="info">
+      <h3>الأكلات السريعة</h3>
+      <div class="eng small">Fast Food</div>
+    </div>
+    <div class="chev">›</div>
+  </a>
+
+  <a class="card" href="cold.html">
+    <img class="thumb" src="https://timeskuwait.com/wp-content/uploads/2024/03/Drinks-780x470.jpg" alt="cold drinks">
+    <div class="info">
+      <h3>المشروبات الباردة</h3>
+      <div class="eng small">Cold Drinks</div>
+    </div>
+    <div class="chev">›</div>
+  </a>
+
+  <a class="card" href="hot.html">
+    <img class="thumb" src="https://kcoffeehub.com/wp-content/uploads/2023/06/pre-ground-and-freshly-ground-coffee-768x432.jpg" alt="hot drinks">
+    <div class="info">
+      <h3>المشروبات الساخنة</h3>
+      <div class="eng small">Hot Drinks</div>
+    </div>
+    <div class="chev">›</div>
+  </a>
+
+  <a class="card" href="hookah.html">
+    <img class="thumb" src="https://st4.depositphotos.com/9904426/28933/i/450/depositphotos_289330680-stock-photo-hookah-hot-coals-on-shisha.jpg" alt="hookah">
+    <div class="info">
+      <h3>النراكيل</h3>
+      <div class="eng small">Hookah</div>
+    </div>
+    <div class="chev">›</div>
+  </a>
+
+  <a class="card" href="dessert.html">
+    <img class="thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXX7315oQaWNbAlf5FOR_fDJt8s-l93S4IZob5nUkvCpdmz6DB3jDQngGIQG0lq_BfsY2kdGcmiDerQVYedXd9qra3LP_qRrzgz-EgCeqjWg1STNMrP9F_Q_Ef86vOLbtawuKRkQ6Hc1R7n3u61i0tiPOP5GTGri9-SFTFO1JCy0VzcIKJWgOYDFKM/s2560/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-2.jpg" alt="desserts">
+    <div class="info">
+      <h3>الحلويات</h3>
+      <div class="eng small">Desserts</div>
+    </div>
+    <div class="chev">›</div>
+  </a>
+
+  <a class="card" href="crepe.html">
+    <img class="thumb" src="https://www.i7lm.com/wp-content/uploads/2020/07/%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%A8.jpg" alt="crepe">
+    <div class="info">
+      <h3>الكريب</h3>
+      <div class="eng small">Crepe</div>
+    </div>
+    <div class="chev">›</div>
+  </a>
+
+  <a class="card" href="milkshake.html">
+    <img class="thumb" src="https://img.freepik.com/premium-photo/strawberry-milkshake-dessert_943471-24.jpg" alt="milkshake">
+    <div class="info">
+      <h3>الميلك شيك</h3>
+      <div class="eng small">Milkshake</div>
+    </div>
+    <div class="chev">›</div>
+  </a>
+
+  <a class="card" href="freshjuice.html">
+    <img class="thumb" src="https://fruitshaven.com/wp-content/uploads/2023/03/Best-Fruits-to-Juice.jpg" alt="fresh juices">
+    <div class="info">
+      <h3>العصائر الطبيعية</h3>
+      <div class="eng small">Fresh Juice</div>
+    </div>
+    <div class="chev">›</div>
+  </a>
+</main>
+
+<!-- footer -->
+<footer style="text-align:center;padding:18px 10px;color:var(--muted);font-size:13px;">
+  <small>الأسعار تقريبية بالسوق العراقي — مكتوبة بالدينار العراقي (د.ع)</small>
+</footer>

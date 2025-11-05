@@ -1,0 +1,117 @@
+/* style.css - mobile-first, clean & elegant for Al Khayma mobile menu */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;600;700&display=swap');
+
+:root{
+  --bg:#f7f5f0;         /* off-white background */
+  --panel:#ffffff;
+  --accent:#6b4a33;     /* brown like logo text */
+  --accent-2:#5a7a4a;   /* olive green accent */
+  --muted:#7a796f;
+  --shadow: 0 10px 30px rgba(20,20,20,0.08);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: 'Tajawal', system-ui, -apple-system, "Segoe UI", Roboto, "Noto Kufi Arabic", Arial;
+  background: var(--bg);
+  color: #222;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding-bottom:40px;
+}
+
+/* subtle patterned overlay if pattern.png exists, else CSS pattern */
+body::after{
+  content:"";
+  position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image: url('pattern.png');
+  background-repeat: repeat;
+  background-size: 220px;
+  opacity: 0.10;
+}
+/* fallback CSS tiny pattern when no pattern.png available */
+@supports (background-image: linear-gradient(0deg, transparent 0 0)){
+  body::after{ background-image:
+    radial-gradient(circle at 10% 20%, rgba(107,122,74,0.06) 0 1px, transparent 1px),
+    radial-gradient(circle at 80% 80%, rgba(107,122,74,0.06) 0 1px, transparent 1px); background-size: 140px 140px;}
+}
+
+/* header */
+.header-wrap{position:relative;z-index:2;padding:18px 16px 6px;display:flex;justify-content:center;align-items:center;}
+/* menu toggle (three lines) on left */
+.menu-toggle{
+  position: absolute;
+  left:14px; top:18px;
+  z-index:5;
+}
+/* hidden checkbox technique */
+#menu-checkbox{display:none}
+.menu-btn{
+  width:42px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;
+  background:transparent;border:none;cursor:pointer;
+}
+/* three lines icon */
+.menu-btn .bar{width:20px;height:2.2px;background:var(--accent);display:block;margin:3px 0;border-radius:2px;transition:transform .25s,opacity .25s}
+
+/* social sheet (appears when checkbox checked) */
+.social-sheet{
+  position: fixed;
+  left: 12px;
+  top: 68px;
+  background: var(--panel);
+  border-radius:12px;
+  padding:10px;
+  box-shadow: var(--shadow);
+  display:none;
+  gap:8px;
+}
+#menu-checkbox:checked + label + .social-sheet{display:flex;flex-direction:column}
+
+/* header center: logo + name */
+.logo-wrap{display:flex;flex-direction:column;align-items:center;gap:8px;z-index:2}
+.logo-wrap img.logo{width:86px;height:86px;object-fit:contain;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,0.08)}
+.site-title{font-size:18px;color:var(--accent);font-weight:700}
+.site-sub{font-size:12px;color:var(--muted);margin-top:-2px}
+
+/* main nav cards (list of categories) */
+.container{padding:12px;max-width:460px;margin:12px auto 30px;z-index:2}
+.card{display:flex;gap:12px;align-items:center;padding:10px;border-radius:12px;background:linear-gradient(180deg, #fff, #fcfbf9);box-shadow:var(--shadow);margin-bottom:12px;text-decoration:none;color:inherit}
+.card img.thumb{width:88px;height:66px;border-radius:10px;object-fit:cover;flex-shrink:0}
+.card .info{flex:1}
+.card .info h3{margin:0;font-size:16px;color:var(--accent);font-weight:700}
+.card .info .eng{font-size:12px;color:var(--muted);margin-top:6px}
+.card .chev{font-size:20px;color:var(--muted)}
+
+/* large image header inside category pages */
+.hero-img{width:100%;height:180px;object-fit:cover;border-radius:14px;display:block;margin-bottom:12px}
+
+/* page layout */
+.page{max-width:460px;margin:12px auto;padding:0 12px;z-index:2}
+.back{display:inline-block;color:var(--accent);font-weight:700;margin:8px 0;text-decoration:none}
+
+/* items grid for category page - stacked list for mobile */
+.items{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.item{background:linear-gradient(180deg,#fff,#fbfbfb);padding:12px;border-radius:12px;box-shadow:var(--shadow);display:flex;gap:10px;align-items:center}
+.item img{width:80px;height:64px;border-radius:8px;object-fit:cover;flex-shrink:0}
+.info-block{flex:1;text-align:right}
+.info-block h4{margin:0;color:var(--accent);font-size:15px}
+.info-block p.desc{margin:6px 0;color:var(--muted);font-size:13px}
+.info-block span.price{display:block;color:var(--accent-2);font-weight:800;font-size:15px}
+
+/* social icon style */
+.social-link{display:flex;gap:8px;align-items:center;color:var(--accent);text-decoration:none;font-weight:600}
+.social-link img{width:24px;height:24px}
+
+/* small helpers */
+.small{font-size:12px;color:var(--muted)}
+/* focus */
+a:focus{outline:3px solid rgba(107,122,74,0.12);outline-offset:4px}
+
+/* responsive: keep mobile-first; if >480 allow tighten */
+@media(min-width:520px){
+  .container,.page{max-width:520px}
+}
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
